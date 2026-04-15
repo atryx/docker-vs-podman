@@ -1,4 +1,4 @@
-<!-- GitAds-Verify: REPLACE_WITH_YOUR_GITADS_VERIFICATION_CODE -->
+<!-- GitAds-Verify: C4E7J738MROCJWWBLAPDNF7K8CQ7XYKG -->
 
 # Docker vs Podman (2026)
 
